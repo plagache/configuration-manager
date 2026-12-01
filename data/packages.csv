@@ -14,25 +14,28 @@ git,fusion,1,workspace/fusion,git@github.com:plagache/fusion.git,ML fusion proje
 git,make-venv,1,workspace/Make-venv,git@github.com:plagache/Make-venv.git,Python venv tool
 git,nvim-fmr,1,workspace/nvim-fmr,git@github.com:plagache/nvim_fmr.git,Portable Neovim tool
 git,ping,1,workspace/ping,git@github.com:plagache/ping.git,WIP project
-git,tiny-test,1,workspace/tiny-test,git@github.com:plagache/tiny_test.git,Tinygrad tests
+git,tiny_test,1,workspace/tiny_test,git@github.com:plagache/tiny_test.git,Tinygrad tests
 git,notes,2,notes,git@gitlab.com:plgch/notes.git,Personal notes
 git,dslr,2,workspace/dslr,git@github.com:plagache/DSLR.git,WIP project
-git,inception-things,2,workspace/inception_of_things,git@github.com:plagache/inception_of_things.git,WIP inception
+git,inception_of_things,2,workspace/inception_of_things,git@github.com:plagache/inception_of_things.git,WIP inception
 git,leaffliction,2,workspace/leaffliction,git@github.com:plagache/leaffliction.git,Project
 git,wallpapers,2,.tools/wallpapers,git@gitlab.com:plgch/wallpapers.git,Personal wallpapers
 ,,,,,
 # === GIT (external repos) ===,,,,,
 git,fzf,0,.tools/fzf,https://github.com/junegunn/fzf.git,Fuzzy finder
 git,fzf-tab,0,.tools/fzf-tab,https://github.com/Aloxaf/fzf-tab,Fzf completion
-git,ut3g,0,workspace/ut3g,git@github.com:plagache/ut3g.git,machine learning hardware setup
-git,tinygrad,0,workspace/tinygrad,git@github.com:tinygrad/tinygrad.git,tinygrad
-git,tinyagent,0,workspace/tinyagent,git@github.com:tinygrad/tinygrad.git,tinygrad checkout to 33cd373ad
+git,ut3g,1,workspace/ut3g,git@github.com:plagache/ut3g.git,machine learning hardware setup
+git,tinygrad,1,workspace/tinygrad,git@github.com:tinygrad/tinygrad.git,tinygrad
+git,tinyagent,1,workspace/tinyagent,git@github.com:tinygrad/tinygrad.git,tinygrad checkout to 33cd373ad
+git,clearcam,1,workspace/clearcam,git@github.com:roryclear/clearcam.git,roryclear clearcam project
+git,yolov9-tinygrad,1,workspace/yolov9-tinygrad,git@github.com:roryclear/yolov9-tinygrad.git,roryclear clearcam project
 git,tmux-thumbs,0,.local/share/tmux/plugins/tmux-thumbs,https://github.com/fcsonline/tmux-thumbs,Better select
 git,tmux-resurrect,0,.local/share/tmux/plugins/tmux-resurrect,https://github.com/tmux-plugins/tmux-resurrect,Session restore
 git,tmux-continuum,0,.local/share/tmux/plugins/tmux-continuum,https://github.com/tmux-plugins/tmux-continuum,Auto-save sessions
 ,,,,,
 # === LN (dotfiles - uses dotfiles_dir from git,dotfiles) ===,,,,
 ln,zsh,0,.config/zsh,,zsh configuration
+ln,.pi,0,.pi,,zsh configuration
 ln,zsh/.zshenv,0,.zshenv,,zsh configuration
 ln,fd,0,.config/fd,,fd configuration
 ln,tmux,0,.config/tmux,,tmux configuration
