@@ -22,6 +22,7 @@ git,leaffliction,2,workspace/leaffliction,git@github.com:plagache/leaffliction.g
 git,wallpapers,2,.tools/wallpapers,git@gitlab.com:plgch/wallpapers.git,Personal wallpapers
 ,,,,,
 # === GIT (external repos) ===,,,,,
+git,configuration-manager,0,workspace/configuration-manager,git@github.com:plagache/configuration-manager.git, config manager
 git,fzf,0,.tools/fzf,https://github.com/junegunn/fzf.git,Fuzzy finder
 git,fzf-tab,0,.tools/fzf-tab,https://github.com/Aloxaf/fzf-tab,Fzf completion
 git,ut3g,1,workspace/ut3g,git@github.com:plagache/ut3g.git,machine learning hardware setup
