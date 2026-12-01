@@ -30,9 +30,11 @@ git,tinygrad,1,workspace/tinygrad,git@github.com:tinygrad/tinygrad.git,tinygrad
 git,tinyagent,1,workspace/tinyagent,git@github.com:tinygrad/tinygrad.git,tinygrad checkout to 33cd373ad
 git,clearcam,1,workspace/clearcam,git@github.com:roryclear/clearcam.git,roryclear clearcam project
 git,yolov9-tinygrad,1,workspace/yolov9-tinygrad,git@github.com:roryclear/yolov9-tinygrad.git,roryclear clearcam project
+git,ut3g,0,workspace/ut3g,git@github.com:plagache/ut3g.git,machine learning hardware setup
 git,tmux-thumbs,0,.local/share/tmux/plugins/tmux-thumbs,https://github.com/fcsonline/tmux-thumbs,Better select
 git,tmux-resurrect,0,.local/share/tmux/plugins/tmux-resurrect,https://github.com/tmux-plugins/tmux-resurrect,Session restore
 git,tmux-continuum,0,.local/share/tmux/plugins/tmux-continuum,https://github.com/tmux-plugins/tmux-continuum,Auto-save sessions
+git,tmux-capture,0,.tools/tmux-capture,https://github.com/kevinhwang91/zsh-tmux-capture.git,capture tmux output
 ,,,,,
 # === LN (dotfiles - uses dotfiles_dir from git,dotfiles) ===,,,,
 ln,zsh,0,.config/zsh,,zsh configuration
@@ -230,6 +232,7 @@ brew,keepassxc,999,,,Password manager not working anymore need to dll appImage
 nix,tmux,0,,,Terminal multiplexer
 nix,fd,0,,,Fast find
 nix,bat,0,,,use by fzf-preview
+nix,wget,0,,,
 nix,ripgrep,0,,,Fast grep
 nix,ffmpeg,0,,,ffmpeg
 nix,bazel,0,,,compiler for zml
